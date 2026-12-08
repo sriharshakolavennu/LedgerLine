@@ -1,5 +1,5 @@
 
-const API_BASE_URL = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '')
+const API_BASE_URL = (import.meta.env.VITE_API_URL || 'https://ledgerline-backend-7b3m.onrender.com').replace(/\/+$/, '')
 
 export async function api(path, { method = 'GET', body, idem } = {}) {
   const headers = { 'Content-Type': 'application/json' }
