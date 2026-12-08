@@ -3,7 +3,7 @@
 **Every rupee. Every movement. Every proof.**
 Money movement with a ledger you can prove: the books always balance and the same request never pays twice.
 
-**Live site:** not deployed yet *(replace with the URL once it is live)*
+**Live site: https://ledgerline-frontend-edms.onrender.com
 
 **Stack:** Java 21, Spring Boot 3.3, PostgreSQL, Flyway (backend); React + Vite (frontend).
 
