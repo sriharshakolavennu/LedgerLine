@@ -51,7 +51,9 @@ public class SecurityConfig {
     CorsConfigurationSource cors(@Value("${ledgerline.cors.origin}") String origin) {
         CorsConfiguration c = new CorsConfiguration();
         c.setAllowedOrigins(List.of(origin));
-        c.setAllowedMethods(List.of("GET", "POST", "OPTIONS"));
+        c.setAllowedMethods(List.of(
+    "GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"
+));
         c.setAllowedHeaders(List.of("Authorization", "Content-Type", "Idempotency-Key"));
         UrlBasedCorsConfigurationSource s = new UrlBasedCorsConfigurationSource();
         s.registerCorsConfiguration("/api/**", c);
